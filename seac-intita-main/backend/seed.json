@@ -1,0 +1,54 @@
+[
+  {
+    "id": "obolon",
+    "name": "ЖК Оболонський",
+    "address": "Київ, просп. Володимира Івасюка, 12",
+    "battery": {"capacity_kwh": 86, "max_kw": 27, "initial_soc": 0.82, "initial_soh": 0.96, "voltage_v": 384},
+    "inverter": {"max_kw": 32, "efficiency": 0.94},
+    "generator": {"max_kw": 23, "tank_l": 78, "initial_fuel_l": 65, "idle_lph": 0.75, "l_per_kwh": 0.28},
+    "solar": {"max_kw": 14},
+    "loads": [
+      {"id": "water", "name": "Насоси водопостачання", "service": "water", "priority": 1, "kw": 4.4},
+      {"id": "heating", "name": "Тепловий пункт", "service": "heating", "priority": 1, "kw": 5.2},
+      {"id": "comms", "name": "Вузол зв’язку", "service": "comms", "priority": 1, "kw": 1.7},
+      {"id": "elevator", "name": "Пасажирські ліфти", "service": "elevator", "priority": 2, "kw": 6.4},
+      {"id": "lighting", "name": "Освітлення спільних зон", "service": "other", "priority": 2, "kw": 2.8},
+      {"id": "parking", "name": "Вентиляція паркінгу", "service": "other", "priority": 3, "kw": 7.5}
+    ],
+    "outages": [{"start_hour": 17, "end_hour": 20}, {"start_hour": 5, "end_hour": 7}]
+  },
+  {
+    "id": "podil",
+    "name": "Подільський квартал",
+    "address": "Київ, вул. Межигірська, 24",
+    "battery": {"capacity_kwh": 60, "max_kw": 22, "initial_soc": 0.75, "initial_soh": 0.92, "voltage_v": 320},
+    "inverter": {"max_kw": 26, "efficiency": 0.95},
+    "generator": {"max_kw": 20, "tank_l": 65, "initial_fuel_l": 47, "idle_lph": 0.65, "l_per_kwh": 0.29},
+    "solar": {"max_kw": 11},
+    "loads": [
+      {"id": "water", "name": "Водопостачання", "service": "water", "priority": 1, "kw": 3.8},
+      {"id": "heating", "name": "Тепловий пункт", "service": "heating", "priority": 1, "kw": 4.3},
+      {"id": "comms", "name": "Мережеве обладнання", "service": "comms", "priority": 1, "kw": 1.2},
+      {"id": "elevator", "name": "Ліфт", "service": "elevator", "priority": 2, "kw": 5.7},
+      {"id": "parking", "name": "Вентиляція", "service": "other", "priority": 3, "kw": 5.8}
+    ],
+    "outages": [{"start_hour": 17, "end_hour": 19}]
+  },
+  {
+    "id": "solomianka",
+    "name": "Солом’янська вежа",
+    "address": "Київ, вул. Солом’янська, 20",
+    "battery": {"capacity_kwh": 110, "max_kw": 34, "initial_soc": 0.9, "initial_soh": 0.98, "voltage_v": 420},
+    "inverter": {"max_kw": 40, "efficiency": 0.95},
+    "generator": {"max_kw": 31, "tank_l": 100, "initial_fuel_l": 69, "idle_lph": 0.9, "l_per_kwh": 0.27},
+    "solar": {"max_kw": 21},
+    "loads": [
+      {"id": "water", "name": "Насосна станція", "service": "water", "priority": 1, "kw": 6},
+      {"id": "heating", "name": "Циркуляція тепла", "service": "heating", "priority": 1, "kw": 6.6},
+      {"id": "comms", "name": "Вузол зв’язку", "service": "comms", "priority": 1, "kw": 2},
+      {"id": "elevator", "name": "Пасажирські ліфти", "service": "elevator", "priority": 2, "kw": 8.8},
+      {"id": "lighting", "name": "Освітлення паркінгу", "service": "other", "priority": 3, "kw": 6.7}
+    ],
+    "outages": [{"start_hour": 18, "end_hour": 21}]
+  }
+]
